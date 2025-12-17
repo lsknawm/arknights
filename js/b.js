@@ -106,14 +106,7 @@ function changeNub(index){
 			nub.innerHTML='//02'
 			break;
 		case 2:
-			nub.innerHTML='///03'
-			break;
-		case 3:
-
-			nub.innerHTML='////04'
-			break;
-		case 4:
-			nub.innerHTML='/////05'
+			nub.innerHTML='///01'
 			break;
 	}
 }
