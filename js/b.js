@@ -109,6 +109,7 @@ function changeNub(index){
 			nub.innerHTML='///03'
 			break;
 		case 3:
+
 			nub.innerHTML='////04'
 			break;
 		case 4:
