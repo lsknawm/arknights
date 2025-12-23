@@ -247,7 +247,7 @@ svg{
 	font-size: 0.675rem;
 	text-align: right;
 	color: #000;
-	font-family: "Bender";
+	font-family: "Bender", serif;
 	background-color: #22bbff;
 	margin-right: 0;
 	padding: 5px 0px;
@@ -257,23 +257,13 @@ svg{
 	box-sizing: content-box;
 	overflow: hidden;
 }
-/*.news li:hover::before{*/
-/*	width: 11em;*/
-/*	margin-right: 2em;*/
-/*	padding: 5px 7px;*/
 
-/*}*/
 .bluelt{color: #22bbff;padding: 0 10px;}
 .news div{
 	display: inline-block;
 }
-/*第三页*/
-.l3{
-	position: relative;
-	height: 100%;
-	padding: 0 6%;
-	overflow: hidden;
-}
+
+
 .lre{
 	height: 80%;
 	position: relative;
@@ -323,12 +313,8 @@ svg{
 #ename{position:absolute;display:inline-block;left:3%;top: 32%; }
 #cvname{position:absolute;display: inline-block;right:8%;top: 32%;}
 #itext{position: absolute;width: 74%;right: 3%;top:12%;}
-/*第四页*/
-.l4{
-	position: relative;
-	height: 100%;
-	transform-origin: left;
-}
+
+
 .introduce{
 	position: absolute;
 	display: inline-block;
